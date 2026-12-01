@@ -27,7 +27,9 @@
   .about p { font-size:17px; line-height:1.75; text-align:center; max-width:760px; margin:0 auto; }
   .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:20px; }
   .card { background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 4px 16px rgba(0,0,0,.10); }
-  .card .dish { height:150px; display:flex; align-items:center; justify-content:center; font-size:64px; }
+  .card .dish { height:190px; overflow:hidden; }
+  .card .dish img { width:100%; height:100%; object-fit:cover; display:block; }
+  .card .dish.emoji { display:flex; align-items:center; justify-content:center; font-size:64px; }
   .card .c { padding:16px 18px; }
   .card h3 { color:#8d1b08; font-size:20px; margin-bottom:6px; }
   .card p { font-size:14.5px; line-height:1.6; color:#6d4c41; font-family:Arial, sans-serif; }
@@ -79,27 +81,27 @@
   <p class="sub">Made fresh, served hot</p>
   <div class="cards">
     <div class="card">
-      <div class="dish d1">🍗</div>
+      <div class="dish"><img src="chicken-fry-thali.jpg" alt="Chicken Fry Thali at Shetkari Raja Dhaba"></div>
       <div class="c"><h3>Chicken Fry Thali</h3><p>Our signature — crispy fried chicken with bhakri, tambda-pandhra rassa and salad. The thali regulars travel for.</p></div>
     </div>
     <div class="card">
-      <div class="dish d2">🍖</div>
+      <div class="dish"><img src="mutton-thali.jpg" alt="Kharda Mutton Thali at Shetkari Raja Dhaba"></div>
       <div class="c"><h3>Kharda Mutton Thali</h3><p>Slow-cooked mutton in fiery kharda masala, served with bhakri and both rassas. Bold, rustic, unforgettable.</p></div>
     </div>
     <div class="card">
-      <div class="dish d3">🍲</div>
+      <div class="dish"><img src="rassa.jpg" alt="Tambda and Pandhra Rassa at Shetkari Raja Dhaba"></div>
       <div class="c"><h3>Tambda &amp; Pandhra Rassa</h3><p>The heart of Kolhapuri food — spicy red rassa and mild white rassa, made fresh every day in the dhaba kitchen.</p></div>
     </div>
     <div class="card">
-      <div class="dish d4">🥗</div>
+      <div class="dish"><img src="chicken-masala-thali.jpg" alt="Chicken Masala Thali at Shetkari Raja Dhaba"></div>
       <div class="c"><h3>Chicken Masala Thali</h3><p>Rich chicken masala with bhakri, rice and rassa — a full, satisfying Kolhapuri meal at an honest price.</p></div>
     </div>
     <div class="card">
-      <div class="dish d5">🍛</div>
+      <div class="dish"><img src="unlimited-thali.jpg" alt="Unlimited Kolhapuri thali at Shetkari Raja Dhaba"></div>
       <div class="c"><h3>Unlimited Tuesday Meals</h3><p>Every Tuesday, unlimited Kolhapuri meals — eat your fill of thalis and rassas. Come hungry, leave happy.</p></div>
     </div>
     <div class="card">
-      <div class="dish d6">🛵</div>
+      <div class="dish d6 emoji">🛵</div>
       <div class="c"><h3>Takeaway &amp; Delivery</h3><p>Hot food packed fresh for home or office. Call or WhatsApp your order — late-night service till 11 PM.</p></div>
     </div>
   </div>
